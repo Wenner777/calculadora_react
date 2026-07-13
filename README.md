@@ -60,15 +60,15 @@ Cada componente possui uma responsabilidade específica, tornando o código mais
 
 ---
 
-## 🎯 Objetivo
+## Objetivo
 
 Este projeto faz parte da minha jornada de aprendizado em React e tem como objetivo consolidar conceitos fundamentais antes de avançar para temas mais complexos, como gerenciamento de estado, hooks, consumo de APIs e roteamento.
 
 ---
 
-## 📷 Preview
+## Preview
 
-*(Adicione aqui uma imagem ou GIF da aplicação.)*
+![Preview da Calculadora](./assets/previewCAlculadora.png)
 
 ---
 
